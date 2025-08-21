@@ -1,5 +1,5 @@
-import TrackWidget from '@/components/TrackWidget';
 import ShipmentTable from '@/components/ShipmentTable';
+import TrackWidget from '@/components/TrackWidget';
 
 export default function Shipments(){
   return (

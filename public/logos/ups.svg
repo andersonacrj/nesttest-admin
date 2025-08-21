@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    <path fill="#FFC20E" d="M256 0l200 80v160c0 160-200 272-200 272S56 400 56 240V80z" />
+    <path fill="#100F0D" d="M256 32L88 96v144c0 136 168 240 168 240s168-104 168-240V96z" />
+    <text x="50%" y="55%" text-anchor="middle" fill="#FFC20E" font-family="Arial Black"
+        font-size="180">UPS</text>
+</svg>

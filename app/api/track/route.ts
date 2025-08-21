@@ -1,10 +1,11 @@
 import { NextResponse } from 'next/server';
 import { z } from 'zod';
+
 import { detectCarrier } from '@/lib/carriers/detect';
+import { trackDHL } from '@/lib/carriers/dhl';
 import { trackFedEx } from '@/lib/carriers/fedex';
 import { trackUPS } from '@/lib/carriers/ups';
 import { trackUSPS } from '@/lib/carriers/usps';
-import { trackDHL } from '@/lib/carriers/dhl';
 import type { Carrier, TrackResult } from '@/types/shipment';
 
 const Body = z.object({

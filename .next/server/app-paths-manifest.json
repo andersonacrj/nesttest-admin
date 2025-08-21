@@ -1,5 +1,13 @@
 {
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(main)/shipments/page": "app/(main)/shipments/page.js",
   "/(main)/dashboard/page": "app/(main)/dashboard/page.js",
   "/api/auth/signout/route": "app/api/auth/signout/route.js",
-  "/(auth)/login/page": "app/(auth)/login/page.js"
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(main)/alerts/page": "app/(main)/alerts/page.js",
+  "/(main)/orders/page": "app/(main)/orders/page.js",
+  "/(main)/providers/page": "app/(main)/providers/page.js",
+  "/(main)/newOrder/page": "app/(main)/newOrder/page.js",
+  "/(main)/settings/page": "app/(main)/settings/page.js",
+  "/(main)/orders/[id]/page": "app/(main)/orders/[id]/page.js"
 }

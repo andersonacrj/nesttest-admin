@@ -1,5 +1,6 @@
 'use client';
 import { useQuery } from '@tanstack/react-query';
+
 import { fetchKpis } from '@/lib/supabase/queries';
 
 export default function KpiCards(){

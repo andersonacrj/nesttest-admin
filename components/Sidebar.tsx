@@ -1,8 +1,9 @@
 'use client';
+import clsx from 'clsx';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useUI } from '@/lib/store/ui';
-import clsx from 'clsx';
+
+
 
 const items = [
   { href: '/dashboard', label: 'Dashboard', icon: '📊' },
@@ -10,7 +11,9 @@ const items = [
   { href: '/providers', label: 'Providers', icon: '🚚' },
   { href: '/alerts', label: 'Alerts', icon: '🔔' },
   { href: '/users', label: 'Users', icon: '👥' },
-  { href: '/settings', label: 'Settings', icon: '⚙️' }
+  { href: '/settings', label: 'Settings', icon: '⚙️' },
+  { href: '/orders', label: 'Orders', icon: '📦' },
+  { href: '/newOrder', label: 'New Order', icon: '➕' }
 ];
 
 export default function Sidebar() {

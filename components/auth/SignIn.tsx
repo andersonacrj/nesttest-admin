@@ -21,7 +21,7 @@ type Props = { redirectTo?: string };
 const dict = {
   en: {
     title: "Sign In",
-    subtitle: "Access your healthcare dashboard",
+    subtitle: "Access your dashboard",
     email: "Email Address",
     password: "Password",
     forgot: "Forgot password?",

@@ -1,4 +1,5 @@
 import type { PostgrestSingleResponse } from '@supabase/supabase-js';
+
 import { getSupabaseClient } from '@/lib/supabase/client';
 
 export type ShipmentRow = {
@@ -79,3 +80,58 @@ export async function fetchSeries(): Promise<Array<{date: string; count: number}
   });
   return Array.from(map.entries()).sort((a,b)=> a[0] < b[0] ? -1 : 1).map(([date,count])=> ({ date, count }));
 }
+
+//Orders
+// lib/supabase/queries.ts
+export async function fetchOrders() {
+  // buscar dados do backend ou retornar mock
+  return [
+    { id: '1', name: 'John Doe', tests: 'A1C, LDL', status: 'Shipped', createdAt: '2025-08-20' },
+    {
+      id: "2",
+      patientName: "Jane Smith",
+      tests: "Influenza A/B",
+      status: "delivered_to_lab",
+      createdAt: new Date().toISOString(),
+    },
+    {
+      id: "3",
+      patientName: "Mike Anderson",
+      tests: "HIV Panel",
+      status: "packed",
+      createdAt: new Date().toISOString(),
+    },
+    {
+      id: "4",
+      patientName: "Emily Johnson",
+      tests: "Blood Panel, Cholesterol",
+      status: "received",
+      createdAt: new Date().toISOString(),
+    },
+    // ...
+  ];
+}
+export async function fetchOrder(id: string) {
+  // buscar dados do backend ou retornar mock
+  return {
+    id,
+    name: 'John Doe',
+    email: 'john@example.com',
+    address: '123 Main St.',
+    tests: 'A1C, LDL',
+    barcode: 'ABC123XYZ',
+    lab: 'LabCorp',
+    tracking: { toPatient: '1Z999...', toLab: '1Z888...' },
+    events: [
+      { status: 'Received', date: '2025-08-19' },
+      { status: 'Packed', date: '2025-08-19' },
+      // ...
+    ],
+    trackingLocations: [
+      { name: 'Warehouse', left: '15%', top: '80%' },
+      { name: 'Patient', left: '50%', top: '55%' },
+      { name: 'Lab', left: '85%', top: '30%' },
+    ],
+  };
+}
+

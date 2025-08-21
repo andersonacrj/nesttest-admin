@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+
 import { cn } from '@/lib/utils'; // se não tiver, troque por simples concatenação
 
 type Props = {
