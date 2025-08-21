@@ -1,0 +1,1 @@
+export default function StatusBadge({status}:{status:'Label'|'Transit'|'Delivery'|'Delivered'|'Exception'}){return <span className='px-2 py-1 rounded-full text-xs bg-[var(--bg-soft)] border border-[var(--line)]'>{status}</span>}

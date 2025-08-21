@@ -1,0 +1,1 @@
+export default function Page(){return <div className='card p-4'>(Users) Coming soon…</div>}

@@ -1,0 +1,6 @@
+-- Usage: set a user's role by their auth uid
+-- select * from auth.users to get id; then run:
+-- update public.profiles set role = 'admin' where id = '...';
+-- or insert if missing:
+-- insert into public.profiles (id, email, role) values ('<uid>', '<email>', 'admin')
+--   on conflict (id) do update set role = excluded.role, email = excluded.email;

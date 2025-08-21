@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/ThemeProvider.tsx"],"sourcesContent":["'use client';\nimport { ThemeProvider as NextThemesProvider } from 'next-themes';\nexport default function ThemeProvider({ children }: { children: React.ReactNode }) {\n  return <NextThemesProvider attribute=\"class\" defaultTheme=\"system\" enableSystem>{children}</NextThemesProvider>;\n}\n"],"names":[],"mappings":";;;;;;AAAA;;;AAEe,SAAS,cAAc,EAAE,QAAQ,EAAiC;IAC/E,qBAAO,wPAAC,gJAAA,CAAA,gBAAkB;QAAC,WAAU;QAAQ,cAAa;QAAS,YAAY;kBAAE;;;;;;AACnF"}},
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/QueryProvider.tsx"],"sourcesContent":["'use client';\nimport { QueryClient, QueryClientProvider } from '@tanstack/react-query';\nimport { ReactQueryDevtools } from '@tanstack/react-query-devtools';\nimport { ReactNode, useState } from 'react';\nexport default function QueryProvider({ children }: { children: ReactNode }) {\n  const [client] = useState(()=> new QueryClient());\n  return <QueryClientProvider client={client}>{children}<ReactQueryDevtools initialIsOpen={false}/></QueryClientProvider>;\n}\n"],"names":[],"mappings":";;;;;;;;;AAAA;;;;;AAIe,SAAS,cAAc,EAAE,QAAQ,EAA2B;IACzE,MAAM,CAAC,OAAO,GAAG,CAAA,GAAA,+MAAA,CAAA,WAAQ,AAAD,EAAE,IAAK,IAAI,6KAAA,CAAA,cAAW;IAC9C,qBAAO,wPAAC,sLAAA,CAAA,sBAAmB;QAAC,QAAQ;;YAAS;0BAAS,wPAAC,oLAAA,CAAA,qBAAkB;gBAAC,eAAe;;;;;;;;;;;;AAC3F"}},
+    {"offset": {"line": 65, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

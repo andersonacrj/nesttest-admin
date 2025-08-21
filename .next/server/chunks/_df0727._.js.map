@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/lib/supabase/server.ts"],"sourcesContent":["// ./lib/supabase/server.ts\nimport { createServerClient } from '@supabase/ssr';\nimport { cookies } from 'next/headers';\n\n\nexport function createSupabaseServer() {\n  const cookieStore = cookies();\n  return createServerClient(\n    process.env.NEXT_PUBLIC_SUPABASE_URL!,\n    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,\n    {\n      cookies: {\n        get(name: string) {\n          return cookieStore.get(name)?.value;\n        },\n        // Em Server Components os cookies são read-only; o SSR lida bem só com get.\n        // Se precisar set/remove, faça isso em Route Handlers (onde é mutável).\n        set() {},\n        remove() {},\n      },\n    }\n  );\n}\n"],"names":[],"mappings":"AAAA,2BAA2B;;;;;;;;;;AAKpB,SAAS;IACd,MAAM,cAAc,CAAA,GAAA,iIAAA,CAAA,UAAO,AAAD;IAC1B,OAAO,CAAA,GAAA,2KAAA,CAAA,qBAAkB,AAAD,sUAGtB;QACE,SAAS;YACP,KAAI,IAAY;gBACd,OAAO,YAAY,GAAG,CAAC,OAAO;YAChC;YACA,4EAA4E;YAC5E,wEAAwE;YACxE,QAAO;YACP,WAAU;QACZ;IACF;AAEJ"}},
+    {"offset": {"line": 29, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 34, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/app/api/auth/signout/route.ts"],"sourcesContent":["import { createSupabaseServer } from '@/lib/supabase/server';\nimport { NextResponse } from 'next/server';\n\nexport async function POST() {\n  const supabase = createSupabaseServer();\n  await supabase.auth.signOut();\n  return NextResponse.json({ ok: true });\n}\n"],"names":[],"mappings":";;;;;;;;AAGO,eAAe;IACpB,MAAM,WAAW,CAAA,GAAA,2HAAA,CAAA,uBAAoB,AAAD;IACpC,MAAM,SAAS,IAAI,CAAC,OAAO;IAC3B,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;QAAE,IAAI;IAAK;AACtC"}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

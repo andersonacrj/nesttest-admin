@@ -1,0 +1,49 @@
+{
+  "name": "nesttest-admin-pro",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx --max-warnings=0",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@hookform/resolvers": "3.9.0",
+    "@supabase/auth-helpers-nextjs": "^0.10.0",
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "2.45.3",
+    "@tanstack/react-query": "5.52.0",
+    "@tanstack/react-query-devtools": "5.52.0",
+    "clsx": "^2.1.1",
+    "i18next": "23.11.5",
+    "lucide-react": "^0.540.0",
+    "next": "14.2.11",
+    "next-themes": "0.3.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-hook-form": "7.52.1",
+    "react-i18next": "14.1.2",
+    "recharts": "2.12.7",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "3.4.10",
+    "zod": "^4.0.17",
+    "zustand": "4.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "@typescript-eslint/eslint-plugin": "8.6.0",
+    "@typescript-eslint/parser": "8.6.0",
+    "autoprefixer": "10.4.19",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.11",
+    "eslint-plugin-import": "2.29.1",
+    "eslint-plugin-unused-imports": "3.2.0",
+    "postcss": "8.4.40",
+    "prettier": "3.3.3",
+    "typescript": "5.5.4"
+  }
+}

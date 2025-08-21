@@ -1,0 +1,5 @@
+{
+  "/(main)/dashboard/page": "app/(main)/dashboard/page.js",
+  "/api/auth/signout/route": "app/api/auth/signout/route.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js"
+}
